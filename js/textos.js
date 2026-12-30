@@ -33,7 +33,7 @@ export const TEXTOS = {
         cvAccesible: "Open Yerson's resume (CV) in a new tab",
       },
       contratar: {
-        titulo: "Have a role in mind?",
+        titulo: "Do you have any positions available?",
         texto: "I'm open to backend engineering roles and freelance projects.",
         llamada: "Request a call",
         cerrar: "Not now",
@@ -125,7 +125,7 @@ export const TEXTOS = {
         cvAccesible: "Abrir la hoja de vida (cv) de Yerson en una pestaña nueva",
       },
       contratar: {
-        titulo: "¿Tienes un puesto en mente?",
+        titulo: "¿¿Tiene algún puesto disponible?",
         texto: "Estoy abierto a puestos de ingeniería backend y proyectos freelance.",
         llamada: "Agendar una llamada",
         cerrar: "Ahora no",
