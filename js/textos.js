@@ -4,20 +4,9 @@ export const TEXTOS = {
       descripcion: "Yerson's portfolio: Python, APIs and tools to build new ideas.",
     },
     cabecera: {
-      inicio: "Renegade, home",
-      navegacionPrincipal: "Main navigation",
-      menu: "Navigation menu",
-      navegacionMovil: "Mobile navigation",
       idioma: "Change language",
       temaClaro: "Switch to light mode",
       temaOscuro: "Switch to dark mode",
-    },
-    secciones: {
-      inicio: "Home",
-      about: "About",
-      proyectos: "Projects",
-      educacion: "Education",
-      contacto: "Contact",
     },
     pie: {
       volverArriba: "Back to top",
@@ -51,7 +40,6 @@ export const TEXTOS = {
         llamada: "Request a call",
         cerrar: "Not now",
         copiar: "Copy email address",
-        copiado: "Copied",
       },
     },
     skills: {
@@ -60,7 +48,7 @@ export const TEXTOS = {
       tecnologias: "Technologies",
     },
     perfil: {
-      titulo: "I'm Yerson Cabrera, an 18-year-old developer on the rise from Peru.",
+      titulo: "I'm Yerson Cabrera, an 18-year-old developer on the rise.",
       introduccion: "Through my self-taught study, I have completed parts of Harvard's CS50 course and thoroughly studied books such as Data Structures and Algorithms in Python, Pro Git, Think Python, and Fluent Python to build a working knowledge of programming principles, version control, and clean code practices. When I'm not programming, you'll probably find me training MMA, learning something new, or planning my next project.",
     },
     proyectos: {
@@ -103,11 +91,6 @@ export const TEXTOS = {
     },
     contacto: {
       titulo: "Let’s talk about what I could bring to your team.",
-      canales: {
-        whatsapp: {
-          mensaje: "Hi Yerson, I saw your portfolio and I’d love to talk about an idea.",
-        },
-      },
     },
   },
   es: {
@@ -115,20 +98,9 @@ export const TEXTOS = {
       descripcion: "Portafolio de Yerson: Python, APIs y herramientas para construir nuevas ideas.",
     },
     cabecera: {
-      inicio: "Renegade, inicio",
-      navegacionPrincipal: "Navegación principal",
-      menu: "Menú de navegación",
-      navegacionMovil: "Navegación móvil",
       idioma: "Cambiar idioma",
       temaClaro: "Cambiar a modo claro",
       temaOscuro: "Cambiar a modo oscuro",
-    },
-    secciones: {
-      inicio: "Inicio",
-      about: "Sobre mí",
-      proyectos: "Proyectos",
-      educacion: "Educación",
-      contacto: "Contacto",
     },
     pie: {
       volverArriba: "Volver arriba",
@@ -162,7 +134,6 @@ export const TEXTOS = {
         llamada: "Agendar una llamada",
         cerrar: "Ahora no",
         copiar: "Copiar correo",
-        copiado: "Copiado",
       },
     },
     skills: {
@@ -171,7 +142,7 @@ export const TEXTOS = {
       tecnologias: "Tecnologías",
     },
     perfil: {
-      titulo: "Soy Yerson Cabrera, desarrollador en crecimiento de 18 años de Perú.",
+      titulo: "Soy Yerson Cabrera, desarrollador en crecimiento de 18 años.",
       introduccion: "A través de mi estudio autodidacta, he completado partes del curso CS50 de Harvard y estudié a fondo libros como Data Structures and Algorithms in Python, Pro Git, Think Python y Fluent Python para construir un conocimiento práctico de principios de programación, control de versiones y buenas prácticas de código limpio. Cuando no estoy programando, probablemente me encuentres entrenando MMA, aprendiendo algo nuevo o planeando mi siguiente proyecto.",
     },
     proyectos: {
@@ -214,11 +185,6 @@ export const TEXTOS = {
     },
     contacto: {
       titulo: "Hablemos sobre lo que puedo aportar a su equipo.",
-      canales: {
-        whatsapp: {
-          mensaje: "Hola Yerson, vi tu portafolio y me gustaría conversar sobre una idea.",
-        },
-      },
     },
   },
 };

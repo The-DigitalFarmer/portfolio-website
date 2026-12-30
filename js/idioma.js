@@ -1,4 +1,4 @@
-import { TEXTOS } from "./textos.js?v=71";
+import { TEXTOS } from "./textos.js?v=73";
 
 const IDIOMAS = ["en", "es"];
 const IDIOMA_PREDETERMINADO = "en";
@@ -44,12 +44,6 @@ function aplicarIdioma(codigo) {
   document.querySelectorAll("[data-i18n-alt]").forEach((elemento) => {
     const valor = resolverRuta(textos, elemento.dataset.i18nAlt);
     if (typeof valor === "string") elemento.setAttribute("alt", valor);
-  });
-
-  const mensajeWhatsApp = textos.contacto.canales.whatsapp.mensaje;
-  document.querySelectorAll("[data-enlace-whatsapp]").forEach((enlace) => {
-    const base = enlace.dataset.enlaceWhatsapp;
-    enlace.href = `${base}?${new URLSearchParams({ text: mensajeWhatsApp })}`;
   });
 
   document.querySelectorAll(".selector-idioma button").forEach((boton) => {

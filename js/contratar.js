@@ -3,21 +3,21 @@ const TEXTO_COPIADO = { en: "Copied", es: "Copiado" };
 export function iniciarContratar() {
   const dialogo = document.getElementById("contratar");
   const disparador = document.querySelector(".boton-contratar");
-  const cabecera = document.querySelector(".cabecera");
+  const controles = document.querySelector(".controles-fijos");
   let temporizadorCopia;
 
   function colocar() {
     if (!dialogo.matches(":popover-open")) return;
-    const altoCabecera = cabecera?.offsetHeight ?? 0;
+    const altoSuperior = controles?.getBoundingClientRect().bottom ?? 0;
     const rect = disparador.getBoundingClientRect();
 
-    if (rect.bottom < altoCabecera || rect.top > innerHeight) {
+    if (rect.bottom < altoSuperior || rect.top > innerHeight) {
       dialogo.hidePopover();
       return;
     }
 
     const superior = rect.top - 10 - dialogo.offsetHeight;
-    const encima = superior >= altoCabecera + 8;
+    const encima = superior >= altoSuperior + 8;
     dialogo.style.left = `${Math.max(12, Math.min(rect.left, innerWidth - 12 - dialogo.offsetWidth))}px`;
     dialogo.style.top = `${Math.max(8, Math.min(encima ? superior : rect.bottom + 10, innerHeight - dialogo.offsetHeight - 8))}px`;
     dialogo.style.transformOrigin = encima ? "bottom left" : "top left";

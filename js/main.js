@@ -1,8 +1,6 @@
-import { iniciarIdioma } from "./idioma.js?v=71";
-import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=63";
-import { iniciarTema } from "./tema.js?v=71";
-import { iniciarContratar } from "./contratar.js?v=2";
-import { iniciarFondos } from "./fondo.js?v=1";
+import { iniciarIdioma } from "./idioma.js?v=72";
+import { iniciarTema } from "./tema.js?v=72";
+import { iniciarContratar } from "./contratar.js?v=3";
 
 function actualizarAnio() {
   const anio = document.getElementById("anio-copyright");
@@ -12,9 +10,6 @@ function actualizarAnio() {
 actualizarAnio();
 window.addEventListener("pageshow", actualizarAnio);
 
-construirNavegacion();
 iniciarIdioma();
 iniciarTema();
 iniciarContratar();
-iniciarFondos();
-iniciarNavegacion();
