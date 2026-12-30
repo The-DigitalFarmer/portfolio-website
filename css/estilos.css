@@ -562,15 +562,9 @@ img {
 }
 .imagen-proyecto {
   overflow: hidden; aspect-ratio: 16 / 9; min-width: 0;
-  background: var(--gutter);
 }
 .imagen-proyecto img {
   display: block; width: 100%; height: 100%; object-fit: cover; object-position: center;
-  filter: grayscale(1); opacity: .85;
-  transition: filter .35s ease, opacity .35s ease;
-}
-.tarjeta-proyecto:hover .imagen-proyecto img {
-  filter: none; opacity: 1;
 }
 .texto-proyecto {
   display: flex; flex-direction: column; align-items: flex-start;
