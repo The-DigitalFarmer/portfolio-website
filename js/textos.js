@@ -125,7 +125,7 @@ export const TEXTOS = {
         cvAccesible: "Abrir la hoja de vida (cv) de Yerson en una pestaña nueva",
       },
       contratar: {
-        titulo: "¿¿Tiene algún puesto disponible?",
+        titulo: "¿Tiene algún puesto disponible?",
         texto: "Estoy abierto a puestos de ingeniería backend y proyectos freelance.",
         llamada: "Agendar una llamada",
         cerrar: "Ahora no",
