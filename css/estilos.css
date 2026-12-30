@@ -730,7 +730,7 @@ img {
 }
 @media (max-width: 767px) {
   .nombre-hero h1 {
-    font-size: clamp(26px, 8vw, 34px); line-height: 1.05;
+    font-size: clamp(26px, 8vw, 30px); line-height: 1.05;
   }
   .rol-hero {
     font-size: 14px; line-height: 20px;
