@@ -1,4 +1,4 @@
-import { iniciarIdioma } from "./idioma.js?v=72";
+import { iniciarIdioma } from "./idioma.js?v=75";
 import { iniciarTema } from "./tema.js?v=72";
 import { iniciarContratar } from "./contratar.js?v=3";
 

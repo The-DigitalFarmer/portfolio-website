@@ -13,16 +13,14 @@ export const TEXTOS = {
     },
     presentacion: {
       descripcion: [
-        "Hey, I’m Yerson.",
-        "I design and build backend systems, often starting with problems I run into myself.",
-        "I care about how systems are structured and how they behave in real use.",
-        "My work spans logical architecture, APIs and databases.",
+        "hey, I’m Yerson.",
+        "i design and build backend systems, often starting with problems I run into myself.",
+        "i care about how systems are structured and how they behave in real use.",
+        "my work spans logical architecture, APIs and databases.",
       ],
       perfil: {
         rol: "Backend Engineer",
         ubicacion: "Lima, Peru",
-        disponibilidad: "Available",
-        edad: "18 years old",
       },
       acciones: {
         contratar: "Hire me",
@@ -57,17 +55,17 @@ export const TEXTOS = {
       tarjetas: {
         harvest: {
           tipo: "In development",
-          descripcion: "Connects inventory, sales and deliveries to coordinate every order from purchase to delivery.",
+          descripcion: "connects inventory, sales and deliveries to coordinate every order from purchase to delivery.",
           alt: "3D illustration of a server connected to inventory boxes, a point-of-sale terminal and a delivery van.",
         },
         flowforge: {
           tipo: "In development",
-          descripcion: "Connects apps and services so data stays in sync between them.",
+          descripcion: "connects apps and services so data stays in sync between them.",
           alt: "3D illustration of a webhook sending a signal to a gear, connected to a bell and a check mark.",
         },
         pymethod: {
           tipo: "In production",
-          descripcion: "Find Python functions and usage examples from the terminal, by name or by describing what you want to do.",
+          descripcion: "find Python functions and usage examples from the terminal, by name or by describing what you want to do.",
           alt: "A magnifying glass and a terminal connected to a module with the Python symbol. The screen shows sorted(scores, reverse=True).",
         },
       },
@@ -107,16 +105,14 @@ export const TEXTOS = {
     },
     presentacion: {
       descripcion: [
-        "Hey, soy Yerson.",
-        "Diseño y construyo sistemas backend, muchas veces partiendo de problemas con los que me encuentro.",
-        "Me importa cómo se estructuran los sistemas y cómo se comportan en uso real.",
-        "Mi trabajo abarca arquitectura lógica, APIs y bases de datos.",
+        "hey, soy Yerson.",
+        "diseño y construyo sistemas backend, muchas veces partiendo de problemas con los que me encuentro.",
+        "me importa cómo se estructuran los sistemas y cómo se comportan en uso real.",
+        "mi trabajo abarca arquitectura lógica, APIs y bases de datos.",
       ],
       perfil: {
         rol: "Ingeniero Backend",
         ubicacion: "Lima, Perú",
-        disponibilidad: "Disponible",
-        edad: "18 años",
       },
       acciones: {
         contratar: "Contrátame",
@@ -151,17 +147,17 @@ export const TEXTOS = {
       tarjetas: {
         harvest: {
           tipo: "En desarrollo",
-          descripcion: "Conecta inventario, ventas y entregas para coordinar cada pedido desde la compra hasta el reparto.",
+          descripcion: "conecta inventario, ventas y entregas para coordinar cada pedido desde la compra hasta el reparto.",
           alt: "Ilustración 3D de un servidor conectado a cajas de inventario, un terminal de venta y una furgoneta de reparto.",
         },
         flowforge: {
           tipo: "En desarrollo",
-          descripcion: "Conecta aplicaciones y servicios para mantener los datos sincronizados entre ellos.",
+          descripcion: "conecta aplicaciones y servicios para mantener los datos sincronizados entre ellos.",
           alt: "Ilustración 3D de un webhook que envía una señal a un engranaje, conectado a una campana y a una marca de verificación.",
         },
         pymethod: {
           tipo: "En producción",
-          descripcion: "Encuentra funciones de Python y ejemplos de uso desde la terminal, por nombre o describiendo lo que quieres hacer.",
+          descripcion: "encuentra funciones de Python y ejemplos de uso desde la terminal, por nombre o describiendo lo que quieres hacer.",
           alt: "Una lupa y una terminal conectadas a un módulo con el símbolo de Python. La pantalla muestra sorted(scores, reverse=True).",
         },
       },

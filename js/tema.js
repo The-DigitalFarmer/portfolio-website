@@ -1,4 +1,4 @@
-import { TEXTOS } from "./textos.js?v=73";
+import { TEXTOS } from "./textos.js?v=75";
 
 function obtenerTema() {
   return document.documentElement.dataset.tema === "claro" ? "claro" : "oscuro";

@@ -1,8 +1,9 @@
-import { TEXTOS } from "./textos.js?v=73";
+import { TEXTOS } from "./textos.js?v=75";
 
 const IDIOMAS = ["en", "es"];
 const IDIOMA_PREDETERMINADO = "en";
 const COOKIE_IDIOMA = "idioma";
+const ETIQUETA_IDIOMA = { en: "inglés", es: "español" };
 
 function normalizarIdioma(valor) {
   return IDIOMAS.includes(valor) ? valor : IDIOMA_PREDETERMINADO;
@@ -46,10 +47,8 @@ function aplicarIdioma(codigo) {
     if (typeof valor === "string") elemento.setAttribute("alt", valor);
   });
 
-  document.querySelectorAll(".selector-idioma button").forEach((boton) => {
-    const activo = boton.dataset.idioma === idioma;
-    boton.classList.toggle("idioma-activo", activo);
-    boton.setAttribute("aria-pressed", String(activo));
+  document.querySelectorAll("[data-control-idioma]").forEach((boton) => {
+    boton.textContent = ETIQUETA_IDIOMA[idioma];
   });
 
   window.dispatchEvent(new CustomEvent("idioma-cambiado", { detail: { idioma } }));
@@ -58,9 +57,9 @@ function aplicarIdioma(codigo) {
 export function iniciarIdioma() {
   aplicarIdioma(normalizarIdioma(leerCookie(COOKIE_IDIOMA)));
 
-  document.querySelectorAll(".selector-idioma button").forEach((boton) => {
+  document.querySelectorAll("[data-control-idioma]").forEach((boton) => {
     boton.addEventListener("click", () => {
-      const idioma = normalizarIdioma(boton.dataset.idioma);
+      const idioma = document.documentElement.lang === "es" ? "en" : "es";
       document.cookie = `${COOKIE_IDIOMA}=${idioma}; path=/; max-age=31536000; samesite=lax`;
       aplicarIdioma(idioma);
     });

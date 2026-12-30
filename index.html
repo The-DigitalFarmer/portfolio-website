@@ -9,7 +9,7 @@
   <title>Yerson Programmer</title>
   <link rel="icon" type="image/svg+xml" href="/assets/svg/favicon.svg?v=1" sizes="any">
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=9" sizes="32x32">
-  <link rel="stylesheet" href="css/estilos.css?v=141">
+  <link rel="stylesheet" href="css/estilos.css?v=145">
   <script>
     (function () {
       try {
@@ -21,10 +21,8 @@
 </head>
 <body>
   <div class="controles-fijos">
-    <div class="selector-idioma" role="group" data-i18n-aria-label="cabecera.idioma">
-      <button type="button" data-idioma="en" class="idioma-activo" aria-pressed="true">EN</button>
-      <button type="button" data-idioma="es" aria-pressed="false">ES</button>
-    </div>
+    <button type="button" class="control-idioma" data-control-idioma data-i18n-aria-label="cabecera.idioma">inglés</button>
+    <span class="separador-controles" aria-hidden="true">|</span>
     <button type="button" class="control-tema" data-control-tema aria-label="Toggle theme">
       <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="12" cy="12" r="4"></circle>
@@ -38,11 +36,6 @@
 
   <main>
     <section id="Home" class="presentacion" aria-labelledby="hero-title">
-      <div class="portada-hero">
-        <div class="marca-agua-hero" aria-hidden="true">
-          <img src="assets/svg/gilfoyle.svg" alt="" width="600" height="820" loading="lazy" decoding="async">
-        </div>
-      </div>
       <div class="perfil-presentacion">
         <div class="perfil-hero">
           <img class="avatar-hero" src="assets/avatar-yerson.jpg" alt="Yerson Cabrera" width="460" height="460" loading="eager" decoding="async">
@@ -56,10 +49,6 @@
               <svg class="icono-ubicacion" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
               <span data-i18n="presentacion.perfil.ubicacion"></span>
             </p>
-            <div class="meta-hero">
-              <span class="disponible-hero" data-i18n="presentacion.perfil.disponibilidad"></span>
-              <span class="edad-hero" data-i18n="presentacion.perfil.edad"></span>
-            </div>
           </div>
         </div>
         <div class="descripcion-presentacion">
@@ -208,7 +197,7 @@
                 <span class="logotipo-educacion" aria-hidden="true">
                   <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
                 </span>
-                <h3>Platzi</h3>
+                <h3>Platzi Platform</h3>
                 <p class="fecha-educacion" data-i18n="educacion.entradas.desarrollo-backend-python.fecha"></p>
               </div>
               <p class="programa-educacion" data-i18n="educacion.entradas.desarrollo-backend-python.programa"></p>
@@ -219,7 +208,7 @@
                 <span class="logotipo-educacion" aria-hidden="true">
                   <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
                 </span>
-                <h3>Platzi</h3>
+                <h3>Platzi Platform</h3>
                 <p class="fecha-educacion">2026</p>
               </div>
               <p class="programa-educacion" data-i18n="educacion.entradas.git-github.programa"></p>
@@ -249,6 +238,6 @@
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=80"></script>
+  <script type="module" src="js/main.js?v=84"></script>
 </body>
 </html>
